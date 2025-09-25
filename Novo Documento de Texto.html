@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title></title>
+	<meta name="generator" content="LibreOffice 25.2.5.2 (Linux)"/>
+	<meta name="created" content="00:00:00"/>
+	<meta name="changed" content="00:00:00"/>
+	<style type="text/css">
+		@page { size: 8.5in 11in; margin: 0.79in }
+		p { margin-bottom: 0.1in; line-height: 115%; background: transparent }
+		pre { background: transparent }
+		pre.western { font-family: "Liberation Mono", monospace; font-size: 10pt }
+		pre.cjk { font-family: "Noto Sans Mono CJK SC", monospace; font-size: 10pt }
+		pre.ctl { font-family: "Liberation Mono", monospace; font-size: 10pt }
+	</style>
+</head>
+<body lang="en-US" link="#000080" vlink="#800000" dir="ltr"><pre class="western">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;pt-BR&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+&lt;title&gt;FreteBrasil&lt;/title&gt;
+&lt;style&gt;
+    * { margin:0; padding:0; box-sizing:border-box; font-family: 'Arial', sans-serif; }
+    body { background-color:#f4f4f4; color:#333; line-height:1.6; }
+    header { background: linear-gradient(90deg,#009900,#ffff00); color:white; padding:20px 0; text-align:center; box-shadow:0 4px 6px rgba(0,0,0,0.1); }
+    header h1 { font-size:2.8em; }
+    nav { margin-top:10px; }
+    nav a { margin:0 15px; font-weight:bold; color:white; transition:0.3s; }
+    nav a:hover { color:#0033cc; }
+    section { padding:60px 20px; max-width:1000px; margin:0 auto; }
+    h2 { margin-bottom:20px; text-align:center; color:#0033cc; }
+    #home { text-align:center; padding:120px 20px; color:#0033cc; animation:fadeIn 1.5s; }
+    #home p { font-size:1.2em; margin-bottom:30px; }
+    form { background:white; padding:30px; border-radius:10px; box-shadow:0 4px 15px rgba(0,0,0,0.1); margin-bottom:40px; transition: transform 0.3s; }
+    form:hover { transform: translateY(-5px); }
+    form label { display:block; margin-top:15px; font-weight:bold; }
+    form input, form textarea, form select { width:100%; padding:10px; margin-top:5px; border-radius:5px; border:1px solid #ccc; transition:0.3s; }
+    form input:focus, form textarea:focus, form select:focus { border-color:#0033cc; outline:none; }
+    form button { margin-top:20px; padding:15px 20px; background:#0033cc; color:white; border:none; border-radius:5px; cursor:pointer; font-size:1em; transition:0.3s; }
+    form button:hover { background:#001a80; }
+    .lista { display:flex; flex-wrap:wrap; gap:15px; margin-top:20px; justify-content:center; }
+    .item { background:#e6f0ff; padding:15px; border-radius:10px; border-left:5px solid #0033cc; width:calc(48% - 10px); box-shadow:0 2px 6px rgba(0,0,0,0.1); transition: transform 0.3s; }
+    .item:hover { transform: translateY(-5px); }
+    .item h4 { margin-bottom:5px; color:#0033cc; }
+    footer { background:#0033cc; color:white; text-align:center; padding:20px 0; margin-top:40px; box-shadow:0 -4px 6px rgba(0,0,0,0.1); }
+    @media(max-width:768px){ nav a { display:block; margin:10px 0; } #home { padding:80px 20px; } .item{width:100%;} }
+    @keyframes fadeIn { from{opacity:0;} to{opacity:1;} }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;header&gt;
+&lt;h1&gt;FreteBrasil&lt;/h1&gt;
+&lt;nav&gt;
+&lt;a href=&quot;#home&quot;&gt;Home&lt;/a&gt;
+&lt;a href=&quot;#motoristas&quot;&gt;Cadastro Motoristas&lt;/a&gt;
+&lt;a href=&quot;#fretes&quot;&gt;Cadastro Fretes&lt;/a&gt;
+&lt;a href=&quot;#contato&quot;&gt;Contato&lt;/a&gt;
+&lt;/nav&gt;
+&lt;/header&gt;
+
+&lt;section id=&quot;home&quot;&gt;
+&lt;h2&gt;Conectando Motoristas e Empresas de Frete&lt;/h2&gt;
+&lt;p&gt;Cadastre-se ou publique fretes com facilidade. O FreteBrasil facilita o transporte em todo o Brasil.&lt;/p&gt;
+&lt;/section&gt;
+
+&lt;section id=&quot;motoristas&quot;&gt;
+&lt;h2&gt;Cadastro de Motoristas&lt;/h2&gt;
+&lt;form id=&quot;formMotorista&quot;&gt;
+&lt;label for=&quot;nomeMotorista&quot;&gt;Nome&lt;/label&gt;
+&lt;input type=&quot;text&quot; id=&quot;nomeMotorista&quot; required&gt;
+&lt;label for=&quot;emailMotorista&quot;&gt;Email&lt;/label&gt;
+&lt;input type=&quot;email&quot; id=&quot;emailMotorista&quot; required&gt;
+&lt;label for=&quot;telefoneMotorista&quot;&gt;Telefone&lt;/label&gt;
+&lt;input type=&quot;tel&quot; id=&quot;telefoneMotorista&quot; required&gt;
+&lt;label for=&quot;caminhaoMotorista&quot;&gt;Tipo de Caminhão&lt;/label&gt;
+&lt;input type=&quot;text&quot; id=&quot;caminhaoMotorista&quot; required&gt;
+&lt;button type=&quot;submit&quot;&gt;Cadastrar&lt;/button&gt;
+&lt;/form&gt;
+&lt;div class=&quot;lista&quot; id=&quot;listaMotoristas&quot;&gt;&lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section id=&quot;fretes&quot;&gt;
+&lt;h2&gt;Cadastro de Fretes&lt;/h2&gt;
+&lt;form id=&quot;formFrete&quot;&gt;
+&lt;label for=&quot;empresaFrete&quot;&gt;Empresa&lt;/label&gt;
+&lt;input type=&quot;text&quot; id=&quot;empresaFrete&quot; required&gt;
+&lt;label for=&quot;origemFrete&quot;&gt;Origem&lt;/label&gt;
+&lt;input type=&quot;text&quot; id=&quot;origemFrete&quot; required&gt;
+&lt;label for=&quot;destinoFrete&quot;&gt;Destino&lt;/label&gt;
+&lt;input type=&quot;text&quot; id=&quot;destinoFrete&quot; required&gt;
+&lt;label for=&quot;descricaoFrete&quot;&gt;Descrição&lt;/label&gt;
+&lt;textarea id=&quot;descricaoFrete&quot; rows=&quot;4&quot; required&gt;&lt;/textarea&gt;
+&lt;button type=&quot;submit&quot;&gt;Publicar Frete&lt;/button&gt;
+&lt;/form&gt;
+&lt;div class=&quot;lista&quot; id=&quot;listaFretes&quot;&gt;&lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section id=&quot;contato&quot;&gt;
+&lt;h2&gt;Contato&lt;/h2&gt;
+&lt;form id=&quot;formContato&quot;&gt;
+&lt;label for=&quot;nomeContato&quot;&gt;Nome&lt;/label&gt;
+&lt;input type=&quot;text&quot; id=&quot;nomeContato&quot; required&gt;
+&lt;label for=&quot;emailContato&quot;&gt;Email&lt;/label&gt;
+&lt;input type=&quot;email&quot; id=&quot;emailContato&quot; required&gt;
+&lt;label for=&quot;mensagemContato&quot;&gt;Mensagem&lt;/label&gt;
+&lt;textarea id=&quot;mensagemContato&quot; rows=&quot;4&quot; required&gt;&lt;/textarea&gt;
+&lt;button type=&quot;submit&quot;&gt;Enviar Mensagem&lt;/button&gt;
+&lt;/form&gt;
+&lt;/section&gt;
+
+&lt;footer&gt;
+&lt;p&gt;© 2025 FreteBrasil. Todos os direitos reservados.&lt;/p&gt;
+&lt;/footer&gt;
+
+&lt;!-- Firebase --&gt;
+&lt;script src=&quot;https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore-compat.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+// Substitua pelos seus dados do Firebase
+const firebaseConfig = {
+  apiKey: &quot;SUA_API_KEY&quot;,
+  authDomain: &quot;SEU_AUTH_DOMAIN&quot;,
+  projectId: &quot;SEU_PROJECT_ID&quot;,
+  storageBucket: &quot;SEU_STORAGE_BUCKET&quot;,
+  messagingSenderId: &quot;SEU_MESSAGING_SENDER_ID&quot;,
+  appId: &quot;SEU_APP_ID&quot;
+};
+
+firebase.initializeApp(firebaseConfig);
+const db = firebase.firestore();
+
+// Função para mostrar motoristas
+function mostrarMotoristas() {
+  const lista = document.getElementById('listaMotoristas');
+  lista.innerHTML = '';
+  db.collection(&quot;motoristas&quot;).get().then((querySnapshot) =&gt; {
+    querySnapshot.forEach((doc) =&gt; {
+      const m = doc.data();
+      const div = document.createElement('div');
+      div.className = 'item';
+      div.innerHTML = `&lt;h4&gt;${m.nome}&lt;/h4&gt;&lt;p&gt;Email: ${m.email}&lt;/p&gt;&lt;p&gt;Telefone: ${m.telefone}&lt;/p&gt;&lt;p&gt;Caminhão: ${m.caminhao}&lt;/p&gt;`;
+      lista.appendChild(div);
+    });
+  });
+}
+
+// Função para mostrar fretes
+function mostrarFretes() {
+  const lista = document.getElementById('listaFretes');
+  lista.innerHTML = '';
+  db.collection(&quot;fretes&quot;).get().then((querySnapshot) =&gt; {
+    querySnapshot.forEach((doc) =&gt; {
+      const f = doc.data();
+      const div = document.createElement('div');
+      div.className = 'item';
+      div.innerHTML = `&lt;h4&gt;${f.empresa}&lt;/h4&gt;&lt;p&gt;Origem: ${f.origem}&lt;/p&gt;&lt;p&gt;Destino: ${f.destino}&lt;/p&gt;&lt;p&gt;Descrição: ${f.descricao}&lt;/p&gt;`;
+      lista.appendChild(div);
+    });
+  });
+}
+
+// Eventos de formulário
+document.getElementById('formMotorista').addEventListener('submit', function(e){
+  e.preventDefault();
+  db.collection(&quot;motoristas&quot;).add({
+    nome: document.getElementById('nomeMotorista').value,
+    email: document.getElementById('emailMotorista').value,
+    telefone: document.getElementById('telefoneMotorista').value,
+    caminhao: document.getElementById('caminhaoMotorista').value
+  }).then(() =&gt; {
+    alert('Motorista cadastrado com sucesso!');
+    this.reset();
+    mostrarMotoristas();
+  });
+});
+
+document.getElementById('formFrete').addEventListener('submit', function(e){
+  e.preventDefault();
+  db.collection(&quot;fretes&quot;).add({
+    empresa: document.getElementById('empresaFrete').value,
+    origem: document.getElementById('origemFrete').value,
+    destino: document.getElementById('destinoFrete').value,
+    descricao: document.getElementById('descricaoFrete').value
+  }).then(() =&gt; {
+    alert('Frete publicado com sucesso!');
+    this.reset();
+    mostrarFretes();
+  });
+});
+
+// Contato simples local
+document.getElementById('formContato').addEventListener('submit', function(e){
+  e.preventDefault();
+  alert('Mensagem enviada com sucesso!');
+  this.reset();
+});
+
+// Mostrar dados ao carregar
+window.onload = () =&gt; {
+  mostrarMotoristas();
+  mostrarFretes();
+};
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>
